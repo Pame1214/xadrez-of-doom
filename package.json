@@ -7,6 +7,7 @@
   },
   "dependencies": {
     "chess.js": "1.4.0",
-    "stockfish": "19.0.1"
+    "stockfish": "19.0.1",
+    "stockfish.js": "10.0.2"
   }
 }
